@@ -35,4 +35,7 @@ THEORY AND EXPLANATION :D
 
 
 
-sorry if there are gramatic mistakes
+CREDITSSSSS 
+---
+
+Malenki Nano Creator [MarkR42](https://github.com/MarkR42/malenki-nano) im ur fan...
