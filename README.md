@@ -1,4 +1,4 @@
-Enrique is a battle bot inspired by [Valkyrie battlebot](https://battlebots.fandom.com/wiki/Valkyrie) 
+StuartJoy is a battle bot inspired by [Valkyrie battlebot](https://battlebots.fandom.com/wiki/Valkyrie) 
 
 This project is because back then i did [Laminax Bot](https://github.com/annaastrs-svg/Battle-Bot-) a battle bot that was inspired by [Bobmshell](https://battlebots.fandom.com/wiki/Bombshell)
 so i improved all the electronic, in my last project i used a esp and MG motors
