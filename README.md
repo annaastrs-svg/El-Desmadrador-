@@ -22,7 +22,7 @@ CAD
 | ESC brushless | Controls the attack | 1 | $13.57 | [Controlador De Velocidad Motor Brushless \| MercadoLibre](URL) |
 | Wheels | For the movement | 2 | $4.72 ea. | [1 Pieza Rueda Llanta De Goma Agujero En D Para Motor N20 \| MercadoLibre](URL) |
 | 3D Design | Making the case | 1 | — | |
-| Wire Kit | Connections for the bot | 1 | $7.11 | [240pcs Cables Jumpers Dupont-20cm Y 10cm H-h, M-m, H-m \| MercadoLibre](URL) |
+
 
 Estimated Total: ~$189.44 USD
 3,494.10 Peso mexicano !!!!!!! WHATTTTT . . . 
