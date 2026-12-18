@@ -1,13 +1,14 @@
-StuartJoy is a battle bot inspired by [Valkyrie battlebot](https://battlebots.fandom.com/wiki/Valkyrie) 
+Stuart is a Pacific battle bot (No weapon) inspired by [Valkyrie battlebot](https://battlebots.fandom.com/wiki/Valkyrie) 
+
+DEMOOO [VIDEOOO](https://youtube.com/shorts/_oQeHBFWs6k?si=-mGRbVAu-Ur6TE87)
 
 This project is because back then i did [Laminax Bot](https://github.com/annaastrs-svg/Battle-Bot-) a battle bot that was inspired by [Bobmshell](https://battlebots.fandom.com/wiki/Bombshell)
-so i improved all the electronic, in my last project i used a esp and MG motors
-i did a search and i discovered that using Brushless motors is better and i discovered the Malenki nano yey
 
+I did this PCB becaus i wanted to understand better allthe electronic inside famous battlebots.
 
-PHOTO
+Schematic
 
-CAD
+PCB 
  
 ## Bill of Materials (BOM)
 
@@ -22,8 +23,6 @@ CAD
 | ESC brushless | Controls the attack | 1 | $13.57 | [Controlador De Velocidad Motor Brushless \| MercadoLibre](URL) |
 | Wheels | For the movement | 2 | $4.72 ea. | [1 Pieza Rueda Llanta De Goma Agujero En D Para Motor N20 \| MercadoLibre](URL) |
 | 3D Design | Making the case | 1 | — | |
-
-
 Estimated Total: ~$189.44 USD
 3,494.10 Peso mexicano !!!!!!! WHATTTTT . . . 
 guys i swere im not scamming hack club i love u 
