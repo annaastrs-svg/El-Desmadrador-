@@ -7,9 +7,19 @@ This project is because back then i did [Laminax Bot](https://github.com/annaast
 I did this PCB becaus i wanted to understand better allthe electronic inside famous battlebots.
 
 Schematic
+<img width="1415" height="966" alt="Captura de pantalla 2026-12-19 105403" src="https://github.com/user-attachments/assets/23af0312-c13c-437a-abc5-55de7b9f0162" />
 
 PCB 
- 
+ <img width="1327" height="827" alt="Captura de pantalla 2026-12-19 105508" src="https://github.com/user-attachments/assets/a0502740-025e-4c1a-a359-202506c0e6f2" />
+
+
+LOOK AT THIS !!!!!!
+<img width="806" height="658" alt="Captura de pantalla 2026-12-19 105531" src="https://github.com/user-attachments/assets/a0ccb787-8e8e-4e50-b7ef-da8414c6002a" />
+<img width="1237" height="865" alt="Captura de pantalla 2026-12-19 105520" src="https://github.com/user-attachments/assets/c721b53c-53ab-4df6-9819-e378417f5d02" />
+<img width="652" height="417" alt="Captura de pantalla 2026-12-19 110034" src="https://github.com/user-attachments/assets/5ce6bdac-57d9-4336-995b-704bf366846c" />
+<img width="663" height="405" alt="Captura de pantalla 2026-12-19 110045" src="https://github.com/user-attachments/assets/eada359a-fc3f-4a1d-aaf6-63cc966feb43" />
+
+
 ## Bill of Materials (BOM)
 
 | Component | Purpose | Qty | Price | Product |
