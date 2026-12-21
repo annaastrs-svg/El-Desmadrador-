@@ -28,6 +28,25 @@ In the PCB I used a lott of components:
 1 Diode_TVS , 
 3 Screw Terminals ,
 
+oay so to talk more about our components. 
+
+The XT30PW are battery and ESC connectors, they can handle 30 A jeje, the SW1 is our switch, its in series with the battery so if u open it, the circuit will stay open and the energy wont go by. 
+
+we will use a shunt resistor 1mohm, this is a little recistence to check the energy, its good cus is small so it loses less energy and heat. 
+the thermistor ntc gets in pair with a resistor so when we do this we create a energy divisor and his voltage change with the battery. 
+
+we have 2 motors and the ESC that are bobinasm so when u cut the energy this things make like picos, so we will add a diode to avoid this jeje, also we will use capacitors, cus the motors need a lot of energy so we need this energy to stay stable. 
+
+many of our components will need 3.3V like the ATiny, the MCP burns the diferent of voltajes and give it up like heat this is omg wao, we have some cvomponents that do the same but not the same JJASJSJS, like out local capacitors, that arent wired to a gpio, they are just there near the components. 
+
+the ATiny checks all the components, temp, checks batterys, and much more, i think evryone know this guy. 
+
+we have some leds for safety and atiny controls them so we can see the states. it goes from lower to higher, from 1 to 6. 
+
+in our programmation side we used TC2030 is for programming its litteraly a cable, we programm the atiny with UPDI, they are alrdy conected in oue pcb. 
+
+the malenki is the flysky listener, the motor driver. 
+
 # Specifications
 In a Battle bot, even if its pacifist you need to take care of your MCP inside, the baterys and etc.
 you always need to leave a space specifically for the wheels so the wires won't hit with the wheels. 
