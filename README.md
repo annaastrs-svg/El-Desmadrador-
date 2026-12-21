@@ -1,8 +1,9 @@
+# Stuart-the-pacificst
 Stuart is a Pacific battle bot (No weapon) inspired by [Valkyrie battlebot](https://battlebots.fandom.com/wiki/Valkyrie) 
 
 !!!!  First prototipe [VIDEOOO](https://youtube.com/shorts/_oQeHBFWs6k?si=-mGRbVAu-Ur6TE87) !!!!
 
-This project is because back then i did [Laminax Bot](https://github.com/annaastrs-svg/Battle-Bot-) a battle bot that was inspired by [Bobmshell](https://battlebots.fandom.com/wiki/Bombshell)
+I did this project because back then i did [Laminax Bot](https://github.com/annaastrs-svg/Battle-Bot-) a battle bot that was inspired by [Bobmshell](https://battlebots.fandom.com/wiki/Bombshell), but I discovered a tod of components more that I can use.
 
 I did this PCB becaus i wanted to understand better all the electronic inside famous battlebots.
 
@@ -22,14 +23,18 @@ In the PCB I used a lott of components:
 1 Electrolitic Capacitor , 
 7 SMD Capacitor , 
 10 SMD Resistor , 
- Thermistor , 
- SMD LED , 
- D_TVS , 
- 3  
+1 Thermistor , 
+5 SMD LED , 
+1 Diode_TVS , 
+3 Screw Terminals ,
 
+# Specifications
+In a Battle bot, even if its pacifist you need to take care of your MCP inside, the baterys and etc.
+you always need to leave a space specifically for the wheels so the wires won't hit with the wheels. 
 
+The shape is a middle moon so the distributiion of weight its important, some times cus of gravity it will just hit the front.
 
-
-## Bill of Materials [BOM](https://github.com/annaastrs-svg/El-Desmadrador-/blob/main/BOM%20DESMADRADOR%20.csv)
+But in the IRL robot you need to use diferent ones.
+[BOM](https://github.com/annaastrs-svg/El-Desmadrador-/blob/main/BOM%20DESMADRADOR%20.csv)
 
 Malenki Nano Creator [MarkR42](https://github.com/MarkR42/malenki-nano) im ur fan...
