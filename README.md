@@ -8,8 +8,7 @@ I did this PCB becaus i wanted to understand better all the electronic inside fa
 
 | Eschematic              | PCB                                               | 3D                                |
 | ----------------------- | ------------------------------------------------- | --------------------------------- |
-|<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" /> |<img width="1327" height="827" alt="Captura de pantalla 2026-12-19 105508" src="https://github.com/user-attachments/assets/a0502740-025e-4c1a-a359-202506c0e6f2" />| 
- |<img width="806" height="658" alt="Captura de pantalla 2026-12-19 105531" src="https://github.com/user-attachments/assets/a0ccb787-8e8e-4e50-b7ef-da8414c6002a" />
+|<img width="1485" height="905" alt="image" src="https://github.com/user-attachments/assets/4a460cf0-e90a-4a6c-b6ba-220d0b59f48f" />|<img width="1327" height="827" alt="Captura de pantalla 2026-12-19 105508" src="https://github.com/user-attachments/assets/a0502740-025e-4c1a-a359-202506c0e6f2" />|<img width="806" height="658" alt="Captura de pantalla 2026-12-19 105531" src="https://github.com/user-attachments/assets/a0ccb787-8e8e-4e50-b7ef-da8414c6002a" />
  
 
 In the PCB I used a lott of components:
