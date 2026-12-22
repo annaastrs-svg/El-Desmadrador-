@@ -5,7 +5,18 @@ Stuart is a Pacific battle bot (No weapon) inspired by [Valkyrie battlebot](http
 
 I did this project because back then i did [Laminax Bot](https://github.com/annaastrs-svg/Battle-Bot-) a battle bot that was inspired by [Bobmshell](https://battlebots.fandom.com/wiki/Bombshell), but I discovered a tod of components more that I can use.
 
-I did this PCB becaus i wanted to understand better all the electronic inside famous battlebots.
+This is the Wiring diagram of the robot. 
+
+![FotoDiagrama](c:\Users\annaa\Pictures\Screenshots\Captura de pantalla 2026-12-21 202708.png)
+
+The malenki is our driver as we know, we are going to use brushless motors (motores sin escobillas para mis compas) and, this kind of motors are weird so we will need a ESC 30A to connect it to the malenki, this ESC have other 3 wires that will be coneccted to the 3 ones in the engine, and the other side of the ESC have 2 energy wires, one to PWR- the red one lol, and the black one to PWR- lolx2 , then the ESC have like servo motors wires lol, the red one we are not going to use it, gnd to gnd and the power one to PMW in the malenki. 
+
+one weird thing is that the N20 doesnt need ESC cus is brushed and the brushless well is brushless lol... so we will connect N20 direct to malenki.
+
+yey thats all the diagram but in words JSJSJ.
+
+
+Also I did this PCB becaus i wanted to understand better all the electronic inside famous battlebots.
 
 | Eschematic              | PCB                                               | 3D                                |
 | ----------------------- | ------------------------------------------------- | --------------------------------- |
