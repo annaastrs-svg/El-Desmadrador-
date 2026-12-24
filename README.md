@@ -58,7 +58,18 @@ in our programmation side we used TC2030 is for programming its litteraly a cabl
 
 the malenki is the flysky listener, the motor driver. 
 
-# Specifications
+# CAD 
+ cad [file](https://github.com/annaastrs-svg/Stuart-the-pacificst/blob/main/CAD/Staurt.stp)
+CAD PROCCES:
+<img width="1916" height="1135" alt="image" src="https://github.com/user-attachments/assets/e08d9130-0d53-41fc-89e7-bc41814b36cf" />
+
+FINAL:
+<img width="1917" height="1068" alt="image" src="https://github.com/user-attachments/assets/1821a3f8-1437-46a6-9513-7c7b14f2a8da" />
+
+im not good at cad  :C
+i tryued my best
+
+# General Specifications
 In a Battle bot, even if its pacifist you need to take care of your MCP inside, the baterys and etc.
 you always need to leave a space specifically for the wheels so the wires won't hit with the wheels. 
 
