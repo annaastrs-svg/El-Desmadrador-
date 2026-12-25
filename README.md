@@ -3,6 +3,11 @@ Stuart is a Pacifict'nt battle bot (weapon) inspired by [Valkyrie battlebot](htt
 
 This is the .exe part of [Stuart-the-Pacifist](https://github.com/annaastrs-svg/Stuart-the-pacificst) 
 
+
+Connections 
+<img width="1650" height="870" alt="Captura de pantalla 2026-12-21 202708" src="https://github.com/user-attachments/assets/ad2f6674-6f33-451c-a668-3c987791652e" />
+
+
  DEMO [VIDEOOO]() 
 
 I Developed the PCB!!!
@@ -49,7 +54,7 @@ in our programmation side we used TC2030 is for programming its litteraly a cabl
 
 the malenki is the flysky listener, the motor driver.
 
-PCB [BOM]()
+PCB [BOM](https://github.com/annaastrs-svg/Stuart-the-pacificst/blob/Stuart-the-Pacifist'nt/PCB%20BOM%20STUART.csv)
 
 # CAD 
 
